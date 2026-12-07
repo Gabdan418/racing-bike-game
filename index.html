@@ -1,30 +1,33 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <title>Velocity Trial</title>
-  <link rel="stylesheet" href="styles.css" />
-  <script type="importmap">
-    {"imports":{"three":"https://cdn.jsdelivr.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
-  </script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <canvas id="game"></canvas>
+  <canvas id="game" width="1280" height="720" aria-label="Velocity Trial motorcycle racing game"></canvas>
+
   <div id="hud">
-    <div id="topbar">
-      <div><span>TIME</span><strong id="time">00:00.000</strong></div>
-      <div><span>BEST</span><strong id="best">--:--.---</strong></div>
-      <div><span>SPEED</span><strong id="speed">000 km/h</strong></div>
-    </div>
-    <div id="status">PRESS ENTER TO START</div>
+    <div class="stat"><span>TIME</span><strong id="time">00:00.000</strong></div>
+    <div class="stat"><span>BEST</span><strong id="best">--:--.---</strong></div>
+    <div class="stat"><span>SPEED</span><strong id="speed">000 km/h</strong></div>
   </div>
+
   <div id="startPanel">
     <h1>VELOCITY <em>TRIAL</em></h1>
-    <p>3D KEYBOARD MOTORCYCLE TIME ATTACK</p>
-    <button id="start">START RUN</button>
-    <div class="controls"><b>W / ↑</b> THROTTLE &nbsp; <b>S / ↓</b> BRAKE<br><b>A D / ← →</b> STEER &nbsp; <b>R</b> RESET</div>
+    <p>KEYBOARD MOTORCYCLE TIME ATTACK</p>
+    <button id="startButton" type="button">START RUN</button>
+    <div class="controls">
+      <span><b>W / ↑</b> Throttle</span>
+      <span><b>S / ↓</b> Brake</span>
+      <span><b>A D / ← →</b> Steer</span>
+      <span><b>R</b> Reset</span>
+    </div>
   </div>
-  <script type="module" src="game.js"></script>
+
+  <div id="message" role="status"></div>
+  <script src="game.js"></script>
 </body>
 </html>

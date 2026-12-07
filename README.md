@@ -1,23 +1,24 @@
-# racing-bike-game
+# Velocity Trial
 
-A 3D browser motorcycle time-trial game built with HTML, CSS, JavaScript, and Three.js.
+A self-contained 3D-style browser motorcycle time-trial game. It uses plain HTML, CSS, Canvas 2D, and JavaScript, so it runs on GitHub Pages without WebGL or external CDN dependencies.
 
 ## Play
 
-Open `index.html` through a local web server:
+Use the link from GitHub Pages, or serve locally:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Open `http://localhost:8080`.
 
 ## Controls
 
 - **W / Up Arrow** — throttle
 - **S / Down Arrow** — brake
-- **A D / Left Right** — steer
-- **R** — reset
+- **A / Left Arrow** — steer left
+- **D / Right Arrow** — steer right
 - **Enter** — start
+- **R** — reset
 
-The course has a smooth 220 m hill-and-bend layout. Crossing the finish line saves the fastest time in local storage.
+The fastest time is saved in the browser's local storage.
